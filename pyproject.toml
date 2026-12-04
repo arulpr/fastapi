@@ -186,6 +186,11 @@ translations = [
     "pygithub >=2.8.1",
 ]
 
+[tool.uv]
+override-dependencies = [
+    "pyasn1>=0.6.5",
+]
+
 [tool.pdm]
 version = { source = "file", path = "fastapi/__init__.py" }
 distribution = true
