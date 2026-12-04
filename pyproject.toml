@@ -130,6 +130,7 @@ dev = [
     { include-group = "translations" },
     "playwright >=1.57.0",
     "prek >=0.2.22",
+    "aiohttp >=3.14.4,<4.0.0",
 ]
 docs = [
     { include-group = "docs-tests" },
